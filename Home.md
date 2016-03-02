@@ -22,7 +22,7 @@ arXiv
   - AISTATS
   - UAI
 
-## Tasks
+## Shared Tasks
 
 - NLP
   - SemEval
