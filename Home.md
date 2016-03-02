@@ -1,2 +1,6 @@
-Project ideas and bibliography
+# Resources 
 
+
+# Ideas
+
+# Papers
