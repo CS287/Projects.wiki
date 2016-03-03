@@ -29,3 +29,5 @@ arXiv
   - CoNLL
   - KDDCup
 - BioNLP
+
+<a href="https://www.kaggle.com/c/kdd-cup-2013-author-disambiguation/data">KDD Cup 2013</a>
