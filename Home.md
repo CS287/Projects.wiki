@@ -25,7 +25,7 @@ arXiv
 ## Shared Tasks
 
 - NLP
-  - SemEval
+  - <a href="http://alt.qcri.org/semeval2016/">SemEval</a>
   - CoNLL
   - KDDCup
 - BioNLP
