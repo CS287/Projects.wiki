@@ -27,7 +27,8 @@ arXiv
 - NLP
   - <a href="http://alt.qcri.org/semeval2016/">SemEval</a>
   - CoNLL
-  - KDDCup
+  - KDDCup (<a href="https://www.kaggle.com/c/kdd-cup-2013-author-disambiguation/data">KDD Cup 2013</a>)
 - BioNLP
-
-<a href="https://www.kaggle.com/c/kdd-cup-2013-author-disambiguation/data">KDD Cup 2013</a>
+- Political Science
+  - IQSS
+  - <a href="http://www.eui.eu/Projects/POLCON/Shared-Task-on-Protest-Event-Mining.aspx">Shared Task on Protest Event Mining</a>
