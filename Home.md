@@ -32,3 +32,7 @@ arXiv
 - Political Science
   - IQSS
   - <a href="http://www.eui.eu/Projects/POLCON/Shared-Task-on-Protest-Event-Mining.aspx">Shared Task on Protest Event Mining</a>
+
+## QA
+
+http://allenai.org/data.html
