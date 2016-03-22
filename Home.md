@@ -35,4 +35,6 @@ arXiv
 
 ## QA
 
-http://allenai.org/data.html
+- http://allenai.org/data.html
+
+- https://research.facebook.com/researchers/1543934539189348
